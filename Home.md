@@ -1,0 +1,4 @@
+# Welcome to the legion-del-mal wiki!
+
+Aprendiendo
+1. wiki
