@@ -5,4 +5,4 @@ Aprendiendo
 
 
 ### Para más información
-Escríbeme aquí
+[Escríbeme aquí](Contact)
